@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.7",
-  "versao": "0.7.1",
-  "novidades": "Livro de Armas: a arma em 3D, que gira quando você arrasta. Mapa: botão grande para fechar.",
-  "arquivo": "windows_0.7.1.zip",
-  "tamanho": 7905299,
-  "sha256": "323757e9fe26005c6fc733c9452ef59d41c6f20e4237e96195eb9264c184a8fb"
+  "versao": "0.7.2",
+  "novidades": "Todo clique andando vira golpe. Cartas: marque e confirme embaixo. Bichos nascem sem travar. Mapa da sala. Câmera de perto a longe. Mais leve com muitos inimigos. A abertura não pula sozinha.",
+  "arquivo": "windows_0.7.2.zip",
+  "tamanho": 24378406,
+  "sha256": "8e21066142eaf8bd67c7607e4cbd29086e6130d79a7f7d0c931fd6e45533877e"
  },
  "android": {
   "base": "0.7",
-  "versao": "0.7.1",
-  "novidades": "Livro de Armas: a arma em 3D, que gira quando você arrasta. Mapa: botão grande para fechar.",
-  "arquivo": "android_0.7.1.zip",
-  "tamanho": 7905299,
-  "sha256": "323757e9fe26005c6fc733c9452ef59d41c6f20e4237e96195eb9264c184a8fb"
+  "versao": "0.7.2",
+  "novidades": "Todo clique andando vira golpe. Cartas: marque e confirme embaixo. Bichos nascem sem travar. Mapa da sala. Câmera de perto a longe. Mais leve com muitos inimigos. A abertura não pula sozinha.",
+  "arquivo": "android_0.7.2.zip",
+  "tamanho": 24378406,
+  "sha256": "8e21066142eaf8bd67c7607e4cbd29086e6130d79a7f7d0c931fd6e45533877e"
  }
 }
