@@ -1,13 +1,19 @@
 {
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
- "android": {
-  "base": "0.7",
-  "versao": "0.7",
-  "novidades": ""
- },
  "windows": {
   "base": "0.7",
-  "versao": "0.7",
-  "novidades": ""
+  "versao": "0.7.1",
+  "novidades": "Livro de Armas: a arma em 3D, que gira quando você arrasta. Mapa: botão grande para fechar.",
+  "arquivo": "windows_0.7.1.zip",
+  "tamanho": 7905299,
+  "sha256": "323757e9fe26005c6fc733c9452ef59d41c6f20e4237e96195eb9264c184a8fb"
+ },
+ "android": {
+  "base": "0.7",
+  "versao": "0.7.1",
+  "novidades": "Livro de Armas: a arma em 3D, que gira quando você arrasta. Mapa: botão grande para fechar.",
+  "arquivo": "android_0.7.1.zip",
+  "tamanho": 7905299,
+  "sha256": "323757e9fe26005c6fc733c9452ef59d41c6f20e4237e96195eb9264c184a8fb"
  }
 }
