@@ -8,6 +8,8 @@ Jogo de ação medieval sombrio, para um jogador. Em português.
 
 ### 📱 [Baixar para celular Android](https://github.com/andrepaparoach-coder/ultima-chama/releases/download/v0.7/ultima_chama_0.7.apk) (397 MB)
 
+> A versão de celular chega nos próximos dias. Por enquanto, só a de Windows está disponível.
+
 1. Baixe pelo celular e abra o arquivo.
 2. Se o celular pedir, permita instalar aplicativos dessa origem. O aviso aparece porque o jogo ainda não está na Play Store.
 3. Já tem uma versão anterior? Instale por cima, sem desinstalar: o progresso continua.
