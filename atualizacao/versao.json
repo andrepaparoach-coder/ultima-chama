@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.2",
-  "novidades": "A abertura toca ao entrar no jogo. Dá para desligar no menu.",
-  "arquivo": "windows_0.8.2.zip",
-  "tamanho": 1309432,
-  "sha256": "38bd86e38e35223e4ae3c9b27d4d646b08ebcfdb2fc0e33d7b380fee84f365ba"
+  "versao": "0.8.3",
+  "novidades": "Chefes mais fortes, menos travadas, economia no calor e consertos dos avisos de vocês",
+  "arquivo": "windows_0.8.3.zip",
+  "tamanho": 3031093,
+  "sha256": "c6c3f9f944c945a9e0ca216f9d8936211b5e7d7c291877b4098f190d3f31e77c"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.2",
-  "novidades": "A abertura toca ao entrar no jogo. Dá para desligar no menu.",
-  "arquivo": "android_0.8.2.zip",
-  "tamanho": 1309434,
-  "sha256": "dc647afadd8cd52a5a28cb6b44c4409224228b72dca7ccf31028f1f4dc872df6"
+  "versao": "0.8.3",
+  "novidades": "Chefes mais fortes, menos travadas, economia no calor e consertos dos avisos de vocês",
+  "arquivo": "android_0.8.3.zip",
+  "tamanho": 3031094,
+  "sha256": "13c167a56ed32852dbe2844903b506c1adc79e8f26ebeda9498d538a0ee2514e"
  }
 }
