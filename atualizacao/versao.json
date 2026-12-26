@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.1",
-  "novidades": "Ataque automático consertado. Forte e chefes mais leves.",
-  "arquivo": "windows_0.8.1.zip",
-  "tamanho": 1245718,
-  "sha256": "9d45ec91a736d21dc84267defb5f442715ef71b14ee44f3215adecb1e2385b2d"
+  "versao": "0.8.2",
+  "novidades": "A abertura toca ao entrar no jogo. Dá para desligar no menu.",
+  "arquivo": "windows_0.8.2.zip",
+  "tamanho": 1309432,
+  "sha256": "38bd86e38e35223e4ae3c9b27d4d646b08ebcfdb2fc0e33d7b380fee84f365ba"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.1",
-  "novidades": "Ataque automático consertado. Forte e chefes mais leves.",
-  "arquivo": "android_0.8.1.zip",
-  "tamanho": 1245720,
-  "sha256": "08560bb97c5b5ee1b6c10f11269403fb1d30aac9a61a6de46db9bfb3f6a74949"
+  "versao": "0.8.2",
+  "novidades": "A abertura toca ao entrar no jogo. Dá para desligar no menu.",
+  "arquivo": "android_0.8.2.zip",
+  "tamanho": 1309434,
+  "sha256": "dc647afadd8cd52a5a28cb6b44c4409224228b72dca7ccf31028f1f4dc872df6"
  }
 }
