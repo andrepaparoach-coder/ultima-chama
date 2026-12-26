@@ -1,19 +1,19 @@
 {
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
-  "base": "0.7",
-  "versao": "0.7.4",
-  "novidades": "Heróis de perto golpeiam sozinhos o Dragão. Topo da tela arrumado no PC.",
-  "arquivo": "windows_0.7.4.zip",
-  "tamanho": 50523862,
-  "sha256": "e8d74fd5fcc819ebd15f4df1b1ad9655d628a4239da6872732ee3b55f7945413"
+  "base": "0.8",
+  "versao": "0.8.1",
+  "novidades": "Ataque automático consertado. Forte e chefes mais leves.",
+  "arquivo": "windows_0.8.1.zip",
+  "tamanho": 1245718,
+  "sha256": "9d45ec91a736d21dc84267defb5f442715ef71b14ee44f3215adecb1e2385b2d"
  },
  "android": {
-  "base": "0.7",
-  "versao": "0.7.4",
-  "novidades": "Heróis de perto golpeiam sozinhos o Dragão. Topo da tela arrumado no PC.",
-  "arquivo": "android_0.7.4.zip",
-  "tamanho": 50671856,
-  "sha256": "afe2c57d57bc9c5024007130ab41ecdd2ea10b79ec02275f753b30a031028d79"
+  "base": "0.8",
+  "versao": "0.8.1",
+  "novidades": "Ataque automático consertado. Forte e chefes mais leves.",
+  "arquivo": "android_0.8.1.zip",
+  "tamanho": 1245720,
+  "sha256": "08560bb97c5b5ee1b6c10f11269403fb1d30aac9a61a6de46db9bfb3f6a74949"
  }
 }
