@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.3",
-  "novidades": "Chefes mais fortes, menos travadas, economia no calor e consertos dos avisos de vocês",
-  "arquivo": "windows_0.8.3.zip",
-  "tamanho": 3031093,
-  "sha256": "c6c3f9f944c945a9e0ca216f9d8936211b5e7d7c291877b4098f190d3f31e77c"
+  "versao": "0.8.4",
+  "novidades": "O Lobo volta a ser homem depois da Ultimate; botão Código à vista; opção de tirar o quadro de FPS; baú sem nada em cima; menos travadas",
+  "arquivo": "windows_0.8.4.zip",
+  "tamanho": 3118451,
+  "sha256": "efd8306aff6bcf9da11cef70d74b0f24639789a16eb833bb7ca71b8c577a6baf"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.3",
-  "novidades": "Chefes mais fortes, menos travadas, economia no calor e consertos dos avisos de vocês",
-  "arquivo": "android_0.8.3.zip",
-  "tamanho": 3031094,
-  "sha256": "13c167a56ed32852dbe2844903b506c1adc79e8f26ebeda9498d538a0ee2514e"
+  "versao": "0.8.4",
+  "novidades": "O Lobo volta a ser homem depois da Ultimate; botão Código à vista; opção de tirar o quadro de FPS; baú sem nada em cima; menos travadas",
+  "arquivo": "android_0.8.4.zip",
+  "tamanho": 3118451,
+  "sha256": "15655987e1f357c165bf620daad4b6d712aad167cf0c8a53f57f8bf3e7884f66"
  }
 }
