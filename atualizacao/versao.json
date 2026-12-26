@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.7",
-  "versao": "0.7.2",
-  "novidades": "Todo clique andando vira golpe. Cartas: marque e confirme embaixo. Bichos nascem sem travar. Mapa da sala. Câmera de perto a longe. Mais leve com muitos inimigos. A abertura não pula sozinha.",
-  "arquivo": "windows_0.7.2.zip",
-  "tamanho": 24378406,
-  "sha256": "8e21066142eaf8bd67c7607e4cbd29086e6130d79a7f7d0c931fd6e45533877e"
+  "versao": "0.7.3",
+  "novidades": "Muito menos travadas e jogo mais leve. A imagem não fica mais borrada depois de uma luta pesada.",
+  "arquivo": "windows_0.7.3.zip",
+  "tamanho": 50507458,
+  "sha256": "473544183065223a3114332f80620d4d2b47befe458fea1533263fecd1ca3951"
  },
  "android": {
   "base": "0.7",
-  "versao": "0.7.2",
-  "novidades": "Todo clique andando vira golpe. Cartas: marque e confirme embaixo. Bichos nascem sem travar. Mapa da sala. Câmera de perto a longe. Mais leve com muitos inimigos. A abertura não pula sozinha.",
-  "arquivo": "android_0.7.2.zip",
-  "tamanho": 24378406,
-  "sha256": "8e21066142eaf8bd67c7607e4cbd29086e6130d79a7f7d0c931fd6e45533877e"
+  "versao": "0.7.3",
+  "novidades": "Muito menos travadas e jogo mais leve. A imagem não fica mais borrada depois de uma luta pesada.",
+  "arquivo": "android_0.7.3.zip",
+  "tamanho": 50655453,
+  "sha256": "da9b1a0ae0dd0336589a577e3e896565bd03584333ffca003e7005d730407398"
  }
 }
