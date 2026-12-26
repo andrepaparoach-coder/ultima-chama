@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.7",
-  "versao": "0.7.3",
-  "novidades": "Muito menos travadas e jogo mais leve. A imagem não fica mais borrada depois de uma luta pesada.",
-  "arquivo": "windows_0.7.3.zip",
-  "tamanho": 50507458,
-  "sha256": "473544183065223a3114332f80620d4d2b47befe458fea1533263fecd1ca3951"
+  "versao": "0.7.4",
+  "novidades": "Heróis de perto golpeiam sozinhos o Dragão. Topo da tela arrumado no PC.",
+  "arquivo": "windows_0.7.4.zip",
+  "tamanho": 50523862,
+  "sha256": "e8d74fd5fcc819ebd15f4df1b1ad9655d628a4239da6872732ee3b55f7945413"
  },
  "android": {
   "base": "0.7",
-  "versao": "0.7.3",
-  "novidades": "Muito menos travadas e jogo mais leve. A imagem não fica mais borrada depois de uma luta pesada.",
-  "arquivo": "android_0.7.3.zip",
-  "tamanho": 50655453,
-  "sha256": "da9b1a0ae0dd0336589a577e3e896565bd03584333ffca003e7005d730407398"
+  "versao": "0.7.4",
+  "novidades": "Heróis de perto golpeiam sozinhos o Dragão. Topo da tela arrumado no PC.",
+  "arquivo": "android_0.7.4.zip",
+  "tamanho": 50671856,
+  "sha256": "afe2c57d57bc9c5024007130ab41ecdd2ea10b79ec02275f753b30a031028d79"
  }
 }
