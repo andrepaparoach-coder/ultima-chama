@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.5",
-  "novidades": "O jogo abre direto na partida em que você parou; prêmio de baú em letra grande; conserto do celular que esquentava e fechava; elites secretos mais difíceis; código dos testadores",
-  "arquivo": "windows_0.8.5.zip",
-  "tamanho": 3251824,
-  "sha256": "70ca3d0e1222c6031da723022fdef44b28483ebbf8d1ed2c95bd03eaeb388bec"
+  "versao": "0.8.6",
+  "novidades": "Cada mapa se prepara uma vez, com aviso na tela, e depois as portas abrem rápido e a luta não trava. Entrada dos chefes lisa. Aviso pequeno quando o celular esquenta e a Economia liga.",
+  "arquivo": "windows_0.8.6.zip",
+  "tamanho": 3340575,
+  "sha256": "24687a539a335521a01fc75dcea93c8e39af67492a166fc468854d723bd9143c"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.5",
-  "novidades": "O jogo abre direto na partida em que você parou; prêmio de baú em letra grande; conserto do celular que esquentava e fechava; elites secretos mais difíceis; código dos testadores",
-  "arquivo": "android_0.8.5.zip",
-  "tamanho": 3251824,
-  "sha256": "70ca3d0e1222c6031da723022fdef44b28483ebbf8d1ed2c95bd03eaeb388bec"
+  "versao": "0.8.6",
+  "novidades": "Cada mapa se prepara uma vez, com aviso na tela, e depois as portas abrem rápido e a luta não trava. Entrada dos chefes lisa. Aviso pequeno quando o celular esquenta e a Economia liga.",
+  "arquivo": "android_0.8.6.zip",
+  "tamanho": 3340575,
+  "sha256": "24687a539a335521a01fc75dcea93c8e39af67492a166fc468854d723bd9143c"
  }
 }
