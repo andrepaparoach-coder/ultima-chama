@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.8",
-  "novidades": "O passo dos heróis acompanha o corpo, o Ferreiro ganhou voz nova e o aviso de atualização aparece também no Forte e no resumo.",
-  "arquivo": "windows_0.8.8.zip",
-  "tamanho": 5593310,
-  "sha256": "da5f6709361bbc801057f9a7977e67a7c33c16a13eb391f4dd6947c505a588c3"
+  "versao": "0.8.9",
+  "novidades": "Chefes e minichefes mais rápidos; monstros da Floresta e dos Campos com mais vida; todo golpe fere só dentro do vermelho no chão; botões mostram o tempo que falta",
+  "arquivo": "windows_0.8.9.zip",
+  "tamanho": 5800811,
+  "sha256": "49978d62ed8cc6db2c664fb9e6fd40855858ce8bd56a2310fda8c7dfe0134ee0"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.8",
-  "novidades": "O passo dos heróis acompanha o corpo, o Ferreiro ganhou voz nova e o aviso de atualização aparece também no Forte e no resumo.",
-  "arquivo": "android_0.8.8.zip",
-  "tamanho": 5593310,
-  "sha256": "da5f6709361bbc801057f9a7977e67a7c33c16a13eb391f4dd6947c505a588c3"
+  "versao": "0.8.9",
+  "novidades": "Chefes e minichefes mais rápidos; monstros da Floresta e dos Campos com mais vida; todo golpe fere só dentro do vermelho no chão; botões mostram o tempo que falta",
+  "arquivo": "android_0.8.9.zip",
+  "tamanho": 5800811,
+  "sha256": "49978d62ed8cc6db2c664fb9e6fd40855858ce8bd56a2310fda8c7dfe0134ee0"
  }
 }
