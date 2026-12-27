@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.6",
-  "novidades": "Cada mapa se prepara uma vez, com aviso na tela, e depois as portas abrem rápido e a luta não trava. Entrada dos chefes lisa. Aviso pequeno quando o celular esquenta e a Economia liga.",
-  "arquivo": "windows_0.8.6.zip",
-  "tamanho": 3340575,
-  "sha256": "24687a539a335521a01fc75dcea93c8e39af67492a166fc468854d723bd9143c"
+  "versao": "0.8.7",
+  "novidades": "Botões com desenhos pintados. Duas esquivas seguidas e depois uma espera curta, mostrada no botão. Errar o golpe avisado dos chefes tira bem mais vida. Quer mais leve? Pausa, Opções, Dificuldade: Fácil.",
+  "arquivo": "windows_0.8.7.zip",
+  "tamanho": 4871775,
+  "sha256": "d937a00466f03c6aa92db1550dad05cfa48f912295038d5adc29e40e602725fb"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.6",
-  "novidades": "Cada mapa se prepara uma vez, com aviso na tela, e depois as portas abrem rápido e a luta não trava. Entrada dos chefes lisa. Aviso pequeno quando o celular esquenta e a Economia liga.",
-  "arquivo": "android_0.8.6.zip",
-  "tamanho": 3340575,
-  "sha256": "24687a539a335521a01fc75dcea93c8e39af67492a166fc468854d723bd9143c"
+  "versao": "0.8.7",
+  "novidades": "Botões com desenhos pintados. Duas esquivas seguidas e depois uma espera curta, mostrada no botão. Errar o golpe avisado dos chefes tira bem mais vida. Quer mais leve? Pausa, Opções, Dificuldade: Fácil.",
+  "arquivo": "android_0.8.7.zip",
+  "tamanho": 4871775,
+  "sha256": "d937a00466f03c6aa92db1550dad05cfa48f912295038d5adc29e40e602725fb"
  }
 }
