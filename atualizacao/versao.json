@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.7",
-  "novidades": "Botões com desenhos pintados. Duas esquivas seguidas e depois uma espera curta, mostrada no botão. Errar o golpe avisado dos chefes tira bem mais vida. Quer mais leve? Pausa, Opções, Dificuldade: Fácil.",
-  "arquivo": "windows_0.8.7.zip",
-  "tamanho": 4871775,
-  "sha256": "d937a00466f03c6aa92db1550dad05cfa48f912295038d5adc29e40e602725fb"
+  "versao": "0.8.8",
+  "novidades": "O passo dos heróis acompanha o corpo, o Ferreiro ganhou voz nova e o aviso de atualização aparece também no Forte e no resumo.",
+  "arquivo": "windows_0.8.8.zip",
+  "tamanho": 5593310,
+  "sha256": "da5f6709361bbc801057f9a7977e67a7c33c16a13eb391f4dd6947c505a588c3"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.7",
-  "novidades": "Botões com desenhos pintados. Duas esquivas seguidas e depois uma espera curta, mostrada no botão. Errar o golpe avisado dos chefes tira bem mais vida. Quer mais leve? Pausa, Opções, Dificuldade: Fácil.",
-  "arquivo": "android_0.8.7.zip",
-  "tamanho": 4871775,
-  "sha256": "d937a00466f03c6aa92db1550dad05cfa48f912295038d5adc29e40e602725fb"
+  "versao": "0.8.8",
+  "novidades": "O passo dos heróis acompanha o corpo, o Ferreiro ganhou voz nova e o aviso de atualização aparece também no Forte e no resumo.",
+  "arquivo": "android_0.8.8.zip",
+  "tamanho": 5593310,
+  "sha256": "da5f6709361bbc801057f9a7977e67a7c33c16a13eb391f4dd6947c505a588c3"
  }
 }
