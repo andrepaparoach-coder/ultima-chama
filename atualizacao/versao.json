@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.10",
-  "novidades": "Contra elites e chefes, cada Ultimate demora mais para encher; o golpe grande de um chefe atravessa metade da Muralha; Salas Elite e minichefes mais fortes; a carta Penas Negras vale o que promete. No Fácil, a força deles não mudou",
-  "arquivo": "windows_0.8.10.zip",
-  "tamanho": 5810749,
-  "sha256": "6dd2c8804834a6b51f059a0c51d03321106faad197adb6e94caca1e8a251c6f3"
+  "versao": "0.8.11",
+  "novidades": "Contra elites e chefes, a barra da Ultimate cresce uma vez só: da segunda em diante pede 50% mais dano, e não aumenta mais. Traz também tudo da 0.8.10: elites, minichefes e chefes mais firmes no Normal e a carta Penas Negras certa",
+  "arquivo": "windows_0.8.11.zip",
+  "tamanho": 5811080,
+  "sha256": "47e393436d90380b434e61ce8c786ff4b5921e85aaa22c295c76cdd859dc7c78"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.10",
-  "novidades": "Contra elites e chefes, cada Ultimate demora mais para encher; o golpe grande de um chefe atravessa metade da Muralha; Salas Elite e minichefes mais fortes; a carta Penas Negras vale o que promete. No Fácil, a força deles não mudou",
-  "arquivo": "android_0.8.10.zip",
-  "tamanho": 5810749,
-  "sha256": "6dd2c8804834a6b51f059a0c51d03321106faad197adb6e94caca1e8a251c6f3"
+  "versao": "0.8.11",
+  "novidades": "Contra elites e chefes, a barra da Ultimate cresce uma vez só: da segunda em diante pede 50% mais dano, e não aumenta mais. Traz também tudo da 0.8.10: elites, minichefes e chefes mais firmes no Normal e a carta Penas Negras certa",
+  "arquivo": "android_0.8.11.zip",
+  "tamanho": 5811080,
+  "sha256": "47e393436d90380b434e61ce8c786ff4b5921e85aaa22c295c76cdd859dc7c78"
  }
 }
