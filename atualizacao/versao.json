@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.12",
-  "novidades": "O salto do Lobisomem Alfa tira menos vida no Normal. Os três fogos do Lenhador sem Cabeça ficam na mesma sala. Recusar um pacto agora pede confirmação. No portão do Forte, o botão Partir aparece junto com o quadro. Traz também tudo da 0.8.11",
-  "arquivo": "windows_0.8.12.zip",
-  "tamanho": 6076082,
-  "sha256": "95a8e86348dc67d107a829959c4d3f5e7df0272e5c213c12a940dced399e2299"
+  "versao": "0.8.13",
+  "novidades": "No Normal, a investida do Lobisomem Alfa na última fase tira menos vida, como já acontecia com o salto. Traz também tudo da 0.8.12: os três fogos do Lenhador sem Cabeça na mesma sala, a confirmação para recusar um pacto e o botão Partir no portão do Forte",
+  "arquivo": "windows_0.8.13.zip",
+  "tamanho": 6078223,
+  "sha256": "7198ccec1a62cb18e42f488ae7d8d322da61d61ae04ce24c8e467bedace27e2a"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.12",
-  "novidades": "O salto do Lobisomem Alfa tira menos vida no Normal. Os três fogos do Lenhador sem Cabeça ficam na mesma sala. Recusar um pacto agora pede confirmação. No portão do Forte, o botão Partir aparece junto com o quadro. Traz também tudo da 0.8.11",
-  "arquivo": "android_0.8.12.zip",
-  "tamanho": 6076759,
-  "sha256": "30d06e05c3e4c8b9bc1231bbab5eab388702148cf3e9d6372f24af9a25b138f6"
+  "versao": "0.8.13",
+  "novidades": "No Normal, a investida do Lobisomem Alfa na última fase tira menos vida, como já acontecia com o salto. Traz também tudo da 0.8.12: os três fogos do Lenhador sem Cabeça na mesma sala, a confirmação para recusar um pacto e o botão Partir no portão do Forte",
+  "arquivo": "android_0.8.13.zip",
+  "tamanho": 6078900,
+  "sha256": "9645f0523a15e1b59a6d94b2dd9637001d0e8fd814b0b38993056be4e3781da0"
  }
 }
