@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.13",
-  "novidades": "No Normal, a investida do Lobisomem Alfa na última fase tira menos vida, como já acontecia com o salto. Traz também tudo da 0.8.12: os três fogos do Lenhador sem Cabeça na mesma sala, a confirmação para recusar um pacto e o botão Partir no portão do Forte",
-  "arquivo": "windows_0.8.13.zip",
-  "tamanho": 6078223,
-  "sha256": "7198ccec1a62cb18e42f488ae7d8d322da61d61ae04ce24c8e467bedace27e2a"
+  "versao": "0.8.14",
+  "novidades": "Guarda e Muralha juntas seguram o golpe grande inteiro, chefe protegido não enche mais a Ultimate, o botão da Ultimate avisa quando ela está ativa e o Bestiário diz a região e a dificuldade dos números.",
+  "arquivo": "windows_0.8.14.zip",
+  "tamanho": 6256904,
+  "sha256": "18f7b499017edf668e7e4e469d28ab1c20bdd82135ec5018edc3297df80ee4fd"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.13",
-  "novidades": "No Normal, a investida do Lobisomem Alfa na última fase tira menos vida, como já acontecia com o salto. Traz também tudo da 0.8.12: os três fogos do Lenhador sem Cabeça na mesma sala, a confirmação para recusar um pacto e o botão Partir no portão do Forte",
-  "arquivo": "android_0.8.13.zip",
-  "tamanho": 6078900,
-  "sha256": "9645f0523a15e1b59a6d94b2dd9637001d0e8fd814b0b38993056be4e3781da0"
+  "versao": "0.8.14",
+  "novidades": "Guarda e Muralha juntas seguram o golpe grande inteiro, chefe protegido não enche mais a Ultimate, o botão da Ultimate avisa quando ela está ativa e o Bestiário diz a região e a dificuldade dos números.",
+  "arquivo": "android_0.8.14.zip",
+  "tamanho": 6257581,
+  "sha256": "3d85f61d3555ad0207842bd39172bf0023b80b613e78f7be8565e38426ad2fa8"
  }
 }
