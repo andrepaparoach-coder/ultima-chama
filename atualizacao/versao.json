@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.16",
-  "novidades": "Golpes novos que tomam a sala no Abade, na Madre Pavio, no Rei na Cova, no Moinho e no Dragão, com aviso no chão: saia do vermelho. A Mãe dos Galhos para depois da varrida: é a hora de bater. O Fácil é oferecido mais cedo a quem cai muito no mesmo lugar. Pedra que não serve na sua arma não aparece mais. Os tiros sempre quebram o que está na frente. Esquiva e Habilidade saem na hora, mesmo no meio dos golpes. O portal espera a luta acabar.",
-  "arquivo": "windows_0.8.16.zip",
-  "tamanho": 6539791,
-  "sha256": "22962295c7d245d03489c705ea748fe1488e0252d27e59cdaeb54d8b2a943931"
+  "versao": "0.8.17",
+  "novidades": "O Sino Afundado dá mais descanso: a onda só volta da parede no fim da luta, e o aviso sai antes. No Abade há tempo de chegar andando ao lugar salvo. No Fácil, os golpes que tomam a sala agora tiram mesmo um terço a menos. A oferta do Fácil não se perde mais para quem usa Votos. A Brasa Guardada só paga a mais a quem morre, não a quem desiste. Nada mais cai no meio do sopro do Dragão nem do giro do Moinho.",
+  "arquivo": "windows_0.8.17.zip",
+  "tamanho": 6562755,
+  "sha256": "3f4d84afa5f744d7b6c2cc54bf97abcd8e7e380c5adea8bb04e5a6c6ce340c8c"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.16",
-  "novidades": "Golpes novos que tomam a sala no Abade, na Madre Pavio, no Rei na Cova, no Moinho e no Dragão, com aviso no chão: saia do vermelho. A Mãe dos Galhos para depois da varrida: é a hora de bater. O Fácil é oferecido mais cedo a quem cai muito no mesmo lugar. Pedra que não serve na sua arma não aparece mais. Os tiros sempre quebram o que está na frente. Esquiva e Habilidade saem na hora, mesmo no meio dos golpes. O portal espera a luta acabar.",
-  "arquivo": "android_0.8.16.zip",
-  "tamanho": 6540468,
-  "sha256": "ef9f90c4e1c454a8b41c6da57ea762729ab2783a197abf7ed2d35ca1aa0cd678"
+  "versao": "0.8.17",
+  "novidades": "O Sino Afundado dá mais descanso: a onda só volta da parede no fim da luta, e o aviso sai antes. No Abade há tempo de chegar andando ao lugar salvo. No Fácil, os golpes que tomam a sala agora tiram mesmo um terço a menos. A oferta do Fácil não se perde mais para quem usa Votos. A Brasa Guardada só paga a mais a quem morre, não a quem desiste. Nada mais cai no meio do sopro do Dragão nem do giro do Moinho.",
+  "arquivo": "android_0.8.17.zip",
+  "tamanho": 6563432,
+  "sha256": "e2b0d3563631b9879c9e60bf44c9a1beaa32294e281caa5421ab917c38289c26"
  }
 }
