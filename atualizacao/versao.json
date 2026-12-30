@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.17",
-  "novidades": "O Sino Afundado dá mais descanso: a onda só volta da parede no fim da luta, e o aviso sai antes. No Abade há tempo de chegar andando ao lugar salvo. No Fácil, os golpes que tomam a sala agora tiram mesmo um terço a menos. A oferta do Fácil não se perde mais para quem usa Votos. A Brasa Guardada só paga a mais a quem morre, não a quem desiste. Nada mais cai no meio do sopro do Dragão nem do giro do Moinho.",
-  "arquivo": "windows_0.8.17.zip",
-  "tamanho": 6562755,
-  "sha256": "3f4d84afa5f744d7b6c2cc54bf97abcd8e7e380c5adea8bb04e5a6c6ce340c8c"
+  "versao": "0.8.18",
+  "novidades": "Noites do Eremita: errar um golpe avisado de chefe custa mais a cada Noite, sem nunca tirar mais de 90% da vida de uma vez. O Fácil agora vale com Votos e também abre as armas únicas; a pintura de arma, a estátua de metal nobre e a marca do retrato são só do Normal. O Forte avisa quando as Noites abrem.",
+  "arquivo": "windows_0.8.18.zip",
+  "tamanho": 6608688,
+  "sha256": "f5055c23bd8f03962d3eeaeb24510680aa804a71f830c68648bee2a486740cb8"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.17",
-  "novidades": "O Sino Afundado dá mais descanso: a onda só volta da parede no fim da luta, e o aviso sai antes. No Abade há tempo de chegar andando ao lugar salvo. No Fácil, os golpes que tomam a sala agora tiram mesmo um terço a menos. A oferta do Fácil não se perde mais para quem usa Votos. A Brasa Guardada só paga a mais a quem morre, não a quem desiste. Nada mais cai no meio do sopro do Dragão nem do giro do Moinho.",
-  "arquivo": "android_0.8.17.zip",
-  "tamanho": 6563432,
-  "sha256": "e2b0d3563631b9879c9e60bf44c9a1beaa32294e281caa5421ab917c38289c26"
+  "versao": "0.8.18",
+  "novidades": "Noites do Eremita: errar um golpe avisado de chefe custa mais a cada Noite, sem nunca tirar mais de 90% da vida de uma vez. O Fácil agora vale com Votos e também abre as armas únicas; a pintura de arma, a estátua de metal nobre e a marca do retrato são só do Normal. O Forte avisa quando as Noites abrem.",
+  "arquivo": "android_0.8.18.zip",
+  "tamanho": 6609365,
+  "sha256": "43cb1814d3892a447eba83d3edf1d82e5e8048736a3ae016d7fc96e60e8b2970"
  }
 }
