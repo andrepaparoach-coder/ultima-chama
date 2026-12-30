@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.19",
-  "novidades": "Dragão e Madre Pavio: quem está longe agora tem tempo de sair andando do fogo que toma a sala. O golpe a mais do Voto do Sino voltou à força certa no Moinho, no Rei e na Madre. Quem vence com Votos no Fácil agora vê isso escrito na tela dos Votos.",
-  "arquivo": "windows_0.8.19.zip",
-  "tamanho": 6618562,
-  "sha256": "d575885e92fc822acda5100d4053f0f05ababccb9ca96dee599e4f7128a30d5a"
+  "versao": "0.8.20",
+  "novidades": "A esquiva agora sai mesmo cercado de bichos, logo depois de levar uma pancada e com o dedo um pouco fora do botão. Som novo nas flechas e nas facas. O Dono da Colheita está mais duro contra quem atira de longe, no Normal.",
+  "arquivo": "windows_0.8.20.zip",
+  "tamanho": 6658189,
+  "sha256": "70e6c726b84c83016b566f6b7268af9b10e6d1d1d8ddb9d24fbaddd48639268e"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.19",
-  "novidades": "Dragão e Madre Pavio: quem está longe agora tem tempo de sair andando do fogo que toma a sala. O golpe a mais do Voto do Sino voltou à força certa no Moinho, no Rei e na Madre. Quem vence com Votos no Fácil agora vê isso escrito na tela dos Votos.",
-  "arquivo": "android_0.8.19.zip",
-  "tamanho": 6619239,
-  "sha256": "452c00d08ad36ab5331ee53b21ac8ccbf89cae54c5cd612443febf493ba82051"
+  "versao": "0.8.20",
+  "novidades": "A esquiva agora sai mesmo cercado de bichos, logo depois de levar uma pancada e com o dedo um pouco fora do botão. Som novo nas flechas e nas facas. O Dono da Colheita está mais duro contra quem atira de longe, no Normal.",
+  "arquivo": "android_0.8.20.zip",
+  "tamanho": 6658866,
+  "sha256": "ad1aa98f8e2d7694fc7bc2be52b865d1d77d6f2a5da2a36cac75fbd7df7ccbe1"
  }
 }
