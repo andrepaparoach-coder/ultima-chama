@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.21",
-  "novidades": "O Dono da Colheita ficou menos duro contra quem luta de perto. A Medalha da Ordem e a Mão da Guardiã agora dizem quantas vezes ainda salvam da morte, e somem do sorteio quando acabam. A dica da Madre Pavio está certa.",
-  "arquivo": "windows_0.8.21.zip",
-  "tamanho": 6668524,
-  "sha256": "1caec339df134d21dd0d8358d50b0226f1218410b7c57dbdc7dac76c2abe01e2"
+  "versao": "0.8.22",
+  "novidades": "A Habilidade não se perde mais quando você esquiva ou leva pancada. Habilidade e Ultimate quebram o entulho da área. O sol do Herege estoura em 1 segundo (era 1,6), puxa os inimigos comuns e segue o chefe. O fim das falas some aos poucos.",
+  "arquivo": "windows_0.8.22.zip",
+  "tamanho": 6710723,
+  "sha256": "abe2a5d08a8b3ab1d0a80770d6ee8e9a293bf29db6892f086a7a9dd0e7396594"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.21",
-  "novidades": "O Dono da Colheita ficou menos duro contra quem luta de perto. A Medalha da Ordem e a Mão da Guardiã agora dizem quantas vezes ainda salvam da morte, e somem do sorteio quando acabam. A dica da Madre Pavio está certa.",
-  "arquivo": "android_0.8.21.zip",
-  "tamanho": 6669201,
-  "sha256": "b06f2f658565df81a792c8d6377342b578e22fcfd2078eaf887f5d77bb17a91c"
+  "versao": "0.8.22",
+  "novidades": "A Habilidade não se perde mais quando você esquiva ou leva pancada. Habilidade e Ultimate quebram o entulho da área. O sol do Herege estoura em 1 segundo (era 1,6), puxa os inimigos comuns e segue o chefe. O fim das falas some aos poucos.",
+  "arquivo": "android_0.8.22.zip",
+  "tamanho": 6711400,
+  "sha256": "62e10770e4395fd23ac584a0ce86c335a035aafc1cc7124bdb110377d5a6d9ff"
  }
 }
