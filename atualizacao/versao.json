@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.23",
-  "novidades": "O aviso da hélice do Moinho que Mói ficou mais curto e diz onde correr: perto do moinho dá para acompanhar as pás; de longe, uma esquiva para cada pá.",
-  "arquivo": "windows_0.8.23.zip",
-  "tamanho": 6711397,
-  "sha256": "0d4676c36e22bc2304226ce5fb8712dc5a3ae16b38fe91f979a75abcb82a4c47"
+  "versao": "0.8.24",
+  "novidades": "Os inimigos batem mais forte a cada região: comuns, elites, minichefes e chefes, no Normal e no Fácil. O Dragão tem mais vida e não perde mais vida durante a cena do Sol Negro. A Ossada Viva se levanta uma vez só. O Primeiro Juramentado aparece antes de os portais abrirem.",
+  "arquivo": "windows_0.8.24.zip",
+  "tamanho": 6725549,
+  "sha256": "1679601a77776e6212f6ab31bd0f24cb49bd9d18401c2d47b61fd7db700d1e1f"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.23",
-  "novidades": "O aviso da hélice do Moinho que Mói ficou mais curto e diz onde correr: perto do moinho dá para acompanhar as pás; de longe, uma esquiva para cada pá.",
-  "arquivo": "android_0.8.23.zip",
-  "tamanho": 6712074,
-  "sha256": "5a6685f5bf0ff8279224ead0018359eee9c0141e6cf7bac0534a7940a779d099"
+  "versao": "0.8.24",
+  "novidades": "Os inimigos batem mais forte a cada região: comuns, elites, minichefes e chefes, no Normal e no Fácil. O Dragão tem mais vida e não perde mais vida durante a cena do Sol Negro. A Ossada Viva se levanta uma vez só. O Primeiro Juramentado aparece antes de os portais abrirem.",
+  "arquivo": "android_0.8.24.zip",
+  "tamanho": 6726226,
+  "sha256": "45179a9521989089cacdf8d293f3f22ae797162830d85cedc4f1c26fb384461a"
  }
 }
