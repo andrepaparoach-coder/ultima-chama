@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.22",
-  "novidades": "A Habilidade não se perde mais quando você esquiva ou leva pancada. Habilidade e Ultimate quebram o entulho da área. O sol do Herege estoura em 1 segundo (era 1,6), puxa os inimigos comuns e segue o chefe. O fim das falas some aos poucos.",
-  "arquivo": "windows_0.8.22.zip",
-  "tamanho": 6710723,
-  "sha256": "abe2a5d08a8b3ab1d0a80770d6ee8e9a293bf29db6892f086a7a9dd0e7396594"
+  "versao": "0.8.23",
+  "novidades": "O aviso da hélice do Moinho que Mói ficou mais curto e diz onde correr: perto do moinho dá para acompanhar as pás; de longe, uma esquiva para cada pá.",
+  "arquivo": "windows_0.8.23.zip",
+  "tamanho": 6711397,
+  "sha256": "0d4676c36e22bc2304226ce5fb8712dc5a3ae16b38fe91f979a75abcb82a4c47"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.22",
-  "novidades": "A Habilidade não se perde mais quando você esquiva ou leva pancada. Habilidade e Ultimate quebram o entulho da área. O sol do Herege estoura em 1 segundo (era 1,6), puxa os inimigos comuns e segue o chefe. O fim das falas some aos poucos.",
-  "arquivo": "android_0.8.22.zip",
-  "tamanho": 6711400,
-  "sha256": "62e10770e4395fd23ac584a0ce86c335a035aafc1cc7124bdb110377d5a6d9ff"
+  "versao": "0.8.23",
+  "novidades": "O aviso da hélice do Moinho que Mói ficou mais curto e diz onde correr: perto do moinho dá para acompanhar as pás; de longe, uma esquiva para cada pá.",
+  "arquivo": "android_0.8.23.zip",
+  "tamanho": 6712074,
+  "sha256": "5a6685f5bf0ff8279224ead0018359eee9c0141e6cf7bac0534a7940a779d099"
  }
 }
