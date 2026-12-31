@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.20",
-  "novidades": "A esquiva agora sai mesmo cercado de bichos, logo depois de levar uma pancada e com o dedo um pouco fora do botão. Som novo nas flechas e nas facas. O Dono da Colheita está mais duro contra quem atira de longe, no Normal.",
-  "arquivo": "windows_0.8.20.zip",
-  "tamanho": 6658189,
-  "sha256": "70e6c726b84c83016b566f6b7268af9b10e6d1d1d8ddb9d24fbaddd48639268e"
+  "versao": "0.8.21",
+  "novidades": "O Dono da Colheita ficou menos duro contra quem luta de perto. A Medalha da Ordem e a Mão da Guardiã agora dizem quantas vezes ainda salvam da morte, e somem do sorteio quando acabam. A dica da Madre Pavio está certa.",
+  "arquivo": "windows_0.8.21.zip",
+  "tamanho": 6668524,
+  "sha256": "1caec339df134d21dd0d8358d50b0226f1218410b7c57dbdc7dac76c2abe01e2"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.20",
-  "novidades": "A esquiva agora sai mesmo cercado de bichos, logo depois de levar uma pancada e com o dedo um pouco fora do botão. Som novo nas flechas e nas facas. O Dono da Colheita está mais duro contra quem atira de longe, no Normal.",
-  "arquivo": "android_0.8.20.zip",
-  "tamanho": 6658866,
-  "sha256": "ad1aa98f8e2d7694fc7bc2be52b865d1d77d6f2a5da2a36cac75fbd7df7ccbe1"
+  "versao": "0.8.21",
+  "novidades": "O Dono da Colheita ficou menos duro contra quem luta de perto. A Medalha da Ordem e a Mão da Guardiã agora dizem quantas vezes ainda salvam da morte, e somem do sorteio quando acabam. A dica da Madre Pavio está certa.",
+  "arquivo": "android_0.8.21.zip",
+  "tamanho": 6669201,
+  "sha256": "b06f2f658565df81a792c8d6377342b578e22fcfd2078eaf887f5d77bb17a91c"
  }
 }
