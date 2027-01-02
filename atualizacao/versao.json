@@ -2,18 +2,18 @@
  "pagina": "https://github.com/andrepaparoach-coder/ultima-chama",
  "windows": {
   "base": "0.8",
-  "versao": "0.8.24",
-  "novidades": "Os inimigos batem mais forte a cada região: comuns, elites, minichefes e chefes, no Normal e no Fácil. O Dragão tem mais vida e não perde mais vida durante a cena do Sol Negro. A Ossada Viva se levanta uma vez só. O Primeiro Juramentado aparece antes de os portais abrirem.",
-  "arquivo": "windows_0.8.24.zip",
-  "tamanho": 6725549,
-  "sha256": "1679601a77776e6212f6ab31bd0f24cb49bd9d18401c2d47b61fd7db700d1e1f"
+  "versao": "0.8.25",
+  "novidades": "Prêmios de chefe e compras não se perdem mais se o jogo fechar na hora errada, e uma conta danificada volta da última cópia boa. O modo Fácil usa agora a dificuldade da versão 0.8.23. Nas Catacumbas, no Normal, vêm no máximo 2 Cegos do Sol por onda.",
+  "arquivo": "windows_0.8.25.zip",
+  "tamanho": 6808219,
+  "sha256": "f0f8d1746d170ce7b93c2ba8e801e8f94bd3bbc64bdd2a9a1697ea88315d86c4"
  },
  "android": {
   "base": "0.8",
-  "versao": "0.8.24",
-  "novidades": "Os inimigos batem mais forte a cada região: comuns, elites, minichefes e chefes, no Normal e no Fácil. O Dragão tem mais vida e não perde mais vida durante a cena do Sol Negro. A Ossada Viva se levanta uma vez só. O Primeiro Juramentado aparece antes de os portais abrirem.",
-  "arquivo": "android_0.8.24.zip",
-  "tamanho": 6726226,
-  "sha256": "45179a9521989089cacdf8d293f3f22ae797162830d85cedc4f1c26fb384461a"
+  "versao": "0.8.25",
+  "novidades": "Prêmios de chefe e compras não se perdem mais se o jogo fechar na hora errada, e uma conta danificada volta da última cópia boa. O modo Fácil usa agora a dificuldade da versão 0.8.23. Nas Catacumbas, no Normal, vêm no máximo 2 Cegos do Sol por onda.",
+  "arquivo": "android_0.8.25.zip",
+  "tamanho": 6808896,
+  "sha256": "f79117f936048199fba5cf13a0b170d22ba99df8721b98ea793e5091b0564779"
  }
 }
